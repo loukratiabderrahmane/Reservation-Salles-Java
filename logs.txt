@@ -1,0 +1,49 @@
+2026-11-27T10:50:17.530900200+01:00 | admin@ds.ma | LOGIN | OK - Connexion réussie.
+2026-11-27T10:50:17.656022700+01:00 | Administration #1 | SALLES | OK - Salles consultées.
+2026-11-27T10:50:17.671383900+01:00 | Administration #1 | RESERVATIONS | OK - Réservations consultées.
+2026-11-27T10:51:46.423364100+01:00 | Administration #1 | AJOUTER | REFUS - Heure attendue au format HH:mm.
+2026-11-27T10:52:38.751229600+01:00 | sara@ds.ma | LOGIN | OK - Connexion réussie.
+2026-11-27T10:52:38.881381+01:00 | Sara #2 | SALLES | OK - Salles consultées.
+2026-11-27T10:52:38.895400800+01:00 | Sara #2 | RESERVATIONS | OK - Réservations consultées.
+2026-11-27T10:52:59.256697+01:00 | yassine@ds.ma | LOGIN | OK - Connexion réussie.
+2026-11-27T10:52:59.372542100+01:00 | Yassine #3 | SALLES | OK - Salles consultées.
+2026-11-27T10:52:59.386428800+01:00 | Yassine #3 | RESERVATIONS | OK - Réservations consultées.
+2026-11-27T10:55:02.444094700+01:00 | Sara #2 | AJOUTER | OK - Opération effectuée.
+2026-11-27T10:55:02.474709700+01:00 | Sara #2 | SALLES | OK - Salles consultées.
+2026-11-27T10:55:02.480861300+01:00 | Sara #2 | RESERVATIONS | OK - Réservations consultées.
+2026-11-27T10:55:15.530569700+01:00 | Administration #1 | SALLES | OK - Salles consultées.
+2026-11-27T10:55:15.538506100+01:00 | Administration #1 | RESERVATIONS | OK - Réservations consultées.
+2026-11-27T10:55:30.811182500+01:00 | Yassine #3 | AJOUTER | REFUS - Salle indisponible sur ce créneau.
+2026-11-27T10:56:43.263802300+01:00 | Yassine #3 | AJOUTER | REFUS - Champ obligatoire, limité à 240 caractères.
+2026-11-27T11:08:48.583317900+01:00 | admin@ds.ma | LOGIN | OK - Connexion réussie.
+2026-11-27T11:08:48.702537900+01:00 | Administration #1 | SALLES | OK - Salles consultées.
+2026-11-27T11:08:48.719020200+01:00 | Administration #1 | RESERVATIONS | OK - Réservations consultées.
+2026-11-27T11:11:20.752637600+01:00 | Administration #1 | SALLES | OK - Salles consultées.
+2026-11-27T11:11:20.758810+01:00 | Administration #1 | RESERVATIONS | OK - Réservations consultées.
+2026-11-27T11:12:04.397779600+01:00 | Administration #1 | AJOUTER | OK - Opération effectuée.
+2026-11-27T11:12:04.426344300+01:00 | Administration #1 | SALLES | OK - Salles consultées.
+2026-11-27T11:12:04.432474200+01:00 | Administration #1 | RESERVATIONS | OK - Réservations consultées.
+2026-11-27T11:12:53.390919200+01:00 | sara@ds.ma | LOGIN | OK - Connexion réussie.
+2026-11-27T11:12:53.511591500+01:00 | Sara #2 | SALLES | OK - Salles consultées.
+2026-11-27T11:12:53.528677200+01:00 | Sara #2 | RESERVATIONS | OK - Réservations consultées.
+2026-11-27T11:13:00.695785300+01:00 | Sara #2 | ANNULER | OK - Opération effectuée.
+2026-11-27T11:13:00.727866700+01:00 | Sara #2 | SALLES | OK - Salles consultées.
+2026-11-27T11:13:00.735416600+01:00 | Sara #2 | RESERVATIONS | OK - Réservations consultées.
+2026-11-27T11:13:03.329859500+01:00 | Sara #2 | SUPPRIMER | OK - Opération effectuée.
+2026-11-27T11:13:03.345786900+01:00 | Sara #2 | SALLES | OK - Salles consultées.
+2026-11-27T11:13:03.352750400+01:00 | Sara #2 | RESERVATIONS | OK - Réservations consultées.
+2026-11-27T11:20:58.260400800+01:00 | Sara #2 | AJOUTER | OK - Opération effectuée.
+2026-11-27T11:20:58.293071200+01:00 | Sara #2 | SALLES | OK - Salles consultées.
+2026-11-27T11:20:58.298947100+01:00 | Sara #2 | RESERVATIONS | OK - Réservations consultées.
+2026-11-27T11:38:42.995454500+01:00 | admin@ds.ma | LOGIN | OK - Connexion réussie.
+2026-11-27T11:38:43.225054500+01:00 | Administration #1 | SALLES | OK - Salles consultées.
+2026-11-27T11:38:43.243809300+01:00 | Administration #1 | RESERVATIONS | OK - Réservations consultées.
+2026-11-27T11:39:06.481673+01:00 | Administration #1 | ANNULER | OK - Opération effectuée.
+2026-11-27T11:39:06.500611800+01:00 | Administration #1 | SALLES | OK - Salles consultées.
+2026-11-27T11:39:06.507139700+01:00 | Administration #1 | RESERVATIONS | OK - Réservations consultées.
+2026-11-27T11:39:22.075683300+01:00 | Administration #1 | AJOUTER | OK - Opération effectuée.
+2026-11-27T11:39:22.103954300+01:00 | Administration #1 | SALLES | OK - Salles consultées.
+2026-11-27T11:39:22.112696100+01:00 | Administration #1 | RESERVATIONS | OK - Réservations consultées.
+2026-11-27T11:39:40.499852400+01:00 | sara@ds.ma | LOGIN | OK - Connexion réussie.
+2026-11-27T11:39:40.635098+01:00 | Sara #2 | SALLES | OK - Salles consultées.
+2026-11-27T11:39:40.644027800+01:00 | Sara #2 | RESERVATIONS | OK - Réservations consultées.
